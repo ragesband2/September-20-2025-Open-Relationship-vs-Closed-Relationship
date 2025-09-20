@@ -1,0 +1,332 @@
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Relationship vs Closed Relationship</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            max-width: 900px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 28px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background: #4a5568;
+            color: white;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+        }
+
+        tr:hover {
+            background-color: #f7fafc;
+        }
+
+        .reason-cell {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .reason-cell:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .image-container {
+            display: none;
+            margin-top: 10px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            transition: filter 2s ease-in-out;
+        }
+
+        .glow-effect {
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                box-shadow: 0 0 5px #ff0000, 0 0 10px #ff0000, 0 0 15px #ff0000;
+            }
+            to {
+                box-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00, 0 0 30px #00ff00;
+            }
+        }
+
+        .color-change {
+            animation: colorShift 2s infinite;
+        }
+
+        @keyframes colorShift {
+            0% { filter: hue-rotate(0deg) saturate(1); }
+            25% { filter: hue-rotate(90deg) saturate(1.5); }
+            50% { filter: hue-rotate(180deg) saturate(2); }
+            75% { filter: hue-rotate(270deg) saturate(1.5); }
+            100% { filter: hue-rotate(360deg) saturate(1); }
+        }
+
+        .voice-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #ff4444;
+            margin-left: 8px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Mga Dahilan Bakit Gusto Ko Na Pumasok sa Open Relationship vs Closed Relationship</h1>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dahilan</th>
+                        <th>Open Relationship</th>
+                        <th>Closed Relationship</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="reason-cell" data-reason="emotional-draining">
+                            Emotional Draining<br><span class="voice-indicator"></span>
+                        </td>
+                        <td class="open-text">Nagbibigay ng mas maluwang na espasyo para sa personal growth at pag-unlad.</td>
+                        <td class="closed-text">Maaaring maging nakakapagod lalo na kapag hindi compatible ang mga tao.</td>
+                    </tr>
+                    <tr>
+                        <td class="reason-cell" data-reason="control">
+                            Pagkontrol sa Relasyon<br><span class="voice-indicator"></span>
+                        </td>
+                        <td class="open-text">Mas malaya at hindi nakakulong ang mga indibidwal.</td>
+                        <td class="closed-text">Maaaring maging mapang-api at nakakasakit sa ilang sitwasyon.</td>
+                    </tr>
+                    <tr>
+                        <td class="reason-cell" data-reason="compatibility">
+                            Compatibility<br><span class="voice-indicator"></span>
+                        </td>
+                        <td class="open-text">Hindi kinakailangan na pareho ang lahat ng aspeto ng buhay.</td>
+                        <td class="closed-text">Kailangan ng mataas na antas ng compatibility sa lahat ng aspeto.</td>
+                    </tr>
+                    <tr>
+                        <td class="reason-cell" data-reason="freedom">
+                            Kalayaan<br><span class="voice-indicator"></span>
+                        </td>
+                        <td class="open-text">Nagbibigay ng kalayaan sa pagpili at pagpapahayag ng sarili.</td>
+                        <td class="closed-text">Maaaring maging nakakadismaya kapag nawalan ng kalayaan.</td>
+                    </tr>
+                    <tr>
+                        <td class="reason-cell" data-reason="expectations">
+                            Mga Pagtuturing<br><span class="voice-indicator"></span>
+                        </td>
+                        <td class="open-text">Mas malayo sa tradisyonal na mga pagtuturing tungkol sa relasyon.</td>
+                        <td class="closed-text">Karaniwang mayroong malaking presyon na sumunod sa mga tradisyon.</td>
+                    </tr>
+                    <tr>
+                        <td class="reason-cell" data-reason="growth">
+                            Personal Growth<br><span class="voice-indicator"></span>
+                        </td>
+                        <td class="open-text">Nagbibigay-daan sa pag-unlad bilang indibidwal habang nasa relasyon.</td>
+                        <td class="closed-text">Maaaring maging nakakalimita ang personal growth dahil sa mga ekspektasyon.</td>
+                    </tr>
+                    <tr>
+                        <td class="reason-cell" data-reason="communication">
+                            Komunikasyon<br><span class="voice-indicator"></span>
+                        </td>
+                        <td class="open-text">Nag-aalok ng mas bukas at transparenteng komunikasyon.</td>
+                        <td class="closed-text">Komunikasyon ay maaaring maging limitado at hindi transparent.</td>
+                    </tr>
+                    <tr>
+                        <td class="reason-cell" data-reason="jealousy">
+                            Inggit<br><span class="voice-indicator"></span>
+                        </td>
+                        <td class="open-text">Nagbibigay ng oportunidad na matuto kung paano hawakan ang inggit.</td>
+                        <td class="closed-text">Inggit ay karaniwan at maaaring maging sanhi ng problema.</td>
+                    </tr>
+                    <tr>
+                        <td class="reason-cell" data-reason="fulfillment">
+                            Kagalingan<br><span class="voice-indicator"></span>
+                        </td>
+                        <td class="open-text">Nagbibigay ng mas malawak na pagkakataon para sa personal fulfillment.</td>
+                        <td class="closed-text">Maaaring maging nakakadismaya kapag hindi nakamit ang personal fulfillment.</td>
+                    </tr>
+                    <tr>
+                        <td class="reason-cell" data-reason="authenticity">
+                            Katotohanan<br><span class="voice-indicator"></span>
+                        </td>
+                        <td class="open-text">Nagbibigay ng mas tunay na pagkakakilala sa sarili at sa iba.</td>
+                        <td class="closed-text">Maaaring maging nakakalimutan ang katotohanan dahil sa mga ekspektasyon.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="footer">
+            <p>I-click mo ang bawat "Dahilan" para marinig ang voice narration at makita ang kaugnay na imahe!</p>
+        </div>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+
+        // Store voices
+        let voices = [];
+
+        function loadVoices() {
+            voices = synth.getVoices();
+        }
+
+        if (synth.onvoiceschanged !== undefined) {
+            synth.onvoiceschanged = loadVoices;
+        }
+
+        // Function to speak text
+        function speak(text, language = 'fil-PH') {
+            if (synth.speaking) {
+                console.log('SpeechSynthesisUtterance speaking');
+                return;
+            }
+
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Find Filipino voice
+            const filipinoVoice = voices.find(voice => 
+                voice.lang.includes(language) || voice.name.includes('Filipino')
+            ) || voices[0];
+
+            utterance.voice = filipinoVoice;
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+
+            utterance.onend = () => {
+                console.log('SpeechSynthesisUtterance ended');
+            };
+
+            utterance.onerror = (event) => {
+                console.error('SpeechSynthesisUtterance error:', event.error);
+            };
+
+            synth.speak(utterance);
+        }
+
+        // Add click events to reason cells
+        document.querySelectorAll('.reason-cell').forEach(cell => {
+            cell.addEventListener('click', function() {
+                const reason = this.getAttribute('data-reason');
+                
+                // Show image container
+                const imageContainer = document.createElement('div');
+                imageContainer.className = 'image-container';
+                
+                // Create image element
+                const img = document.createElement('img');
+                img.src = `https://picsum.photos/seed/${reason}/400/300.jpg`;
+                img.alt = reason;
+                
+                // Add classes for effects
+                img.classList.add('color-change');
+                setTimeout(() => {
+                    img.classList.remove('color-change');
+                    img.classList.add('glow-effect');
+                }, 2000);
+                
+                imageContainer.appendChild(img);
+                this.appendChild(imageContainer);
+                
+                // Speak the text
+                const textToSpeak = this.textContent.trim().replace(/\s+/g, ' ');
+                speak(textToSpeak);
+                
+                // Remove image after 10 seconds
+                setTimeout(() => {
+                    if (imageContainer.parentNode === this) {
+                        this.removeChild(imageContainer);
+                    }
+                }, 10000);
+            });
+        });
+
+        // Initial voice setup
+        loadVoices();
+
+        // Welcome message
+        setTimeout(() => {
+            speak("Maligayang araw! Ito ang table na naglalayong ipakita ang mga dahilan kung bakit gusto ko na pumasok sa open relationship kumpara sa closed relationship.");
+        }, 1000);
+    </script>
+</body>
+</html>
